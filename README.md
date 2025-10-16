@@ -23,6 +23,6 @@ pip install .\requirements.txt
 Considerando que o backend esteja rodando:
 
 - `app.py`: simples `GET`, possível alterar `param` para deferentes filtros
-- `gen.py`: simples gerador de entradas aleatório, pega o tempo atual como base.
+- `gen.py`: simples gerador de entradas aleatório, pega o tempo atual como base (gerando 10 entradas).
 
 **ATENÇÃO:** Necessário ter ao menos **1 parametro** e **1 estação** (configurado com o parametro) para funcionar.
